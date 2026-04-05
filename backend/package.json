@@ -1,0 +1,38 @@
+{
+  "name": "learnroute-backend",
+  "version": "1.0.0",
+  "description": "LearnRoute authentication backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed": "node scripts/seedDatabase.js"
+  },
+  "keywords": [
+    "learnroute",
+    "authentication"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.6",
+    "dotenv": "^16.0.3",
+    "express": "^4.22.1",
+    "express-validator": "^7.0.0",
+    "jsonwebtoken": "^9.0.0",
+    "mongoose": "^7.8.9"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/theosss2006-arch/LearnRoute-with-admin.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/theosss2006-arch/LearnRoute-with-admin/issues"
+  },
+  "homepage": "https://github.com/theosss2006-arch/LearnRoute-with-admin#readme"
+}

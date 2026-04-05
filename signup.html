@@ -1,0 +1,210 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnRoute - Sign Up</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page auth-signup-page">
+    <div class="auth-container-modern">
+        <div class="auth-grid">
+            <!-- Left Panel - Brand & Features -->
+            <section class="auth-brand-section">
+                <div class="brand-content">
+                    <div class="brand-header">
+                        <div class="brand-logo">
+                            <h1>LearnRoute</h1>
+                        </div>
+                        <p class="brand-subtitle">Platform de Aprendizaje</p>
+                    </div>
+
+                    <div class="brand-message">
+                        <h2>Start your journey</h2>
+                        <p>Join thousands of students building their career paths</p>
+                    </div>
+
+                    <ul class="features-list">
+                        <li>
+                            <span class="feature-icon">✓</span>
+                            <span>Free career assessment</span>
+                        </li>
+                        <li>
+                            <span class="feature-icon">✓</span>
+                            <span>Personalized learning paths</span>
+                        </li>
+                        <li>
+                            <span class="feature-icon">✓</span>
+                            <span>Progress & achievement tracking</span>
+                        </li>
+                        <li>
+                            <span class="feature-icon">✓</span>
+                            <span>Get expert guidance</span>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Right Panel - Signup Form -->
+            <section class="auth-form-section">
+                <div class="form-container">
+                    <div class="form-header">
+                        <h2>Create Account</h2>
+                        <p>Join our learning community in minutes</p>
+                    </div>
+
+                    <form id="signupForm" class="auth-form modern-form">
+                        <!-- Name Fields in Row -->
+                        <div class="form-row">
+                            <div class="form-group modern-input-group">
+                                <label for="firstName" class="form-label">First Name</label>
+                                <div class="input-wrapper">
+                                    <input
+                                        type="text"
+                                        id="firstName"
+                                        name="firstName"
+                                        class="form-input"
+                                        placeholder="John"
+                                        required
+                                    >
+                                </div>
+                                <span class="error-message" id="firstNameError"></span>
+                            </div>
+
+                            <div class="form-group modern-input-group">
+                                <label for="lastName" class="form-label">Last Name</label>
+                                <div class="input-wrapper">
+                                    <input
+                                        type="text"
+                                        id="lastName"
+                                        name="lastName"
+                                        class="form-input"
+                                        placeholder="Doe"
+                                        required
+                                    >
+                                </div>
+                                <span class="error-message" id="lastNameError"></span>
+                            </div>
+                        </div>
+
+                        <!-- Email Field -->
+                        <div class="form-group modern-input-group">
+                            <label for="signupEmail" class="form-label">Email Address</label>
+                            <div class="input-wrapper">
+                                <input
+                                    type="email"
+                                    id="signupEmail"
+                                    name="email"
+                                    class="form-input"
+                                    placeholder="your@email.com"
+                                    required
+                                >
+                                <span class="input-icon">✉</span>
+                            </div>
+                            <span class="error-message" id="signupEmailError"></span>
+                        </div>
+
+                        <!-- Phone Field -->
+                        <div class="form-group modern-input-group">
+                            <label for="phoneNumber" class="form-label">Phone Number</label>
+                            <div class="input-wrapper">
+                                <input
+                                    type="tel"
+                                    id="phoneNumber"
+                                    name="phoneNumber"
+                                    class="form-input"
+                                    placeholder="+1 (555) 000-0000"
+                                    required
+                                >
+                                <span class="input-icon">📱</span>
+                            </div>
+                            <span class="error-message" id="phoneNumberError"></span>
+                        </div>
+
+                        <!-- Password Field -->
+                        <div class="form-group modern-input-group">
+                            <label for="signupPassword" class="form-label">Password</label>
+                            <div class="input-wrapper password-wrapper">
+                                <input
+                                    type="password"
+                                    id="signupPassword"
+                                    name="password"
+                                    class="form-input"
+                                    placeholder="••••••••"
+                                    required
+                                >
+                                <button
+                                    type="button"
+                                    class="toggle-password-btn"
+                                    id="toggleSignupPassword"
+                                    title="Show or hide password"
+                                >
+                                    <span class="eye-icon">👁</span>
+                                </button>
+                            </div>
+                            <span class="error-message" id="signupPasswordError"></span>
+                            <div class="password-requirements" id="passwordRequirements">
+                                <p class="requirement-title">Password requirements:</p>
+                                <ul>
+                                    <li id="req-length" class="requirement"><span class="req-icon">○</span> 8+ characters</li>
+                                    <li id="req-uppercase" class="requirement"><span class="req-icon">○</span> Uppercase (A-Z)</li>
+                                    <li id="req-lowercase" class="requirement"><span class="req-icon">○</span> Lowercase (a-z)</li>
+                                    <li id="req-number" class="requirement"><span class="req-icon">○</span> Number (0-9)</li>
+                                    <li id="req-special" class="requirement"><span class="req-icon">○</span> Special char (!@#$%^&*)</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Confirm Password Field -->
+                        <div class="form-group modern-input-group">
+                            <label for="confirmPassword" class="form-label">Confirm Password</label>
+                            <div class="input-wrapper password-wrapper">
+                                <input
+                                    type="password"
+                                    id="confirmPassword"
+                                    name="confirmPassword"
+                                    class="form-input"
+                                    placeholder="••••••••"
+                                    required
+                                >
+                                <button
+                                    type="button"
+                                    class="toggle-password-btn"
+                                    id="toggleConfirmPassword"
+                                    title="Show or hide password"
+                                >
+                                    <span class="eye-icon">👁</span>
+                                </button>
+                            </div>
+                            <span class="error-message" id="confirmPasswordError"></span>
+                        </div>
+
+                        <!-- Terms & Conditions -->
+                        <div class="form-group">
+                            <label class="checkbox-modern" for="terms">
+                                <input type="checkbox" id="terms" name="terms" required>
+                                <span class="checkbox-label">
+                                    I agree to the <a href="#" class="link-text">Terms of Service</a> and <a href="#" class="link-text">Privacy Policy</a>
+                                </span>
+                            </label>
+                            <span class="error-message" id="termsError"></span>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="btn btn-primary btn-large signup-btn">Create Account</button>
+                    </form>
+
+                    <!-- Login Link -->
+                    <div class="form-footer">
+                        <p class="login-prompt">
+                            Already have an account? <a href="index.html" class="login-link">Sign in</a>
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="signup.js"></script>
+</body>
+</html>

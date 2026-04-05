@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - LearnRoute</title>
+    <link rel="stylesheet" href="../admin.css">
+</head>
+<body class="admin-login-page">
+    <div class="admin-login-container">
+        <main class="admin-login-card modern-admin-login">
+            <div class="admin-login-header">
+                <h1>Admin Portal</h1>
+                <p>Secure authentication required</p>
+            </div>
+
+            <form id="adminLoginForm" class="admin-form modern-form">
+                <div class="form-group modern-input-group">
+                    <label for="adminEmail" class="form-label">Email Address</label>
+                    <div class="input-wrapper">
+                        <input 
+                            class="form-input admin-input" 
+                            id="adminEmail" 
+                            type="email" 
+                            required 
+                            placeholder="admin@learnroute.com"
+                            autocomplete="email"
+                        >
+                        <span class="input-icon">✉</span>
+                    </div>
+                </div>
+
+                <div class="form-group modern-input-group">
+                    <label for="adminPassword" class="form-label">Password</label>
+                    <div class="input-wrapper password-wrapper">
+                        <input 
+                            class="form-input admin-input" 
+                            id="adminPassword" 
+                            type="password" 
+                            required 
+                            placeholder="••••••••"
+                            autocomplete="current-password"
+                        >
+                        <button 
+                            type="button" 
+                            class="toggle-password-btn" 
+                            id="toggleAdminPassword"
+                            title="Show or hide password"
+                        >
+                            <span class="eye-icon">👁</span>
+                        </button>
+                    </div>
+                </div>
+
+                <p id="adminLoginError" class="admin-error"></p>
+                <button class="btn-primary btn-large admin-btn" type="submit">Sign In</button>
+            </form>
+
+            <div class="admin-footer">
+                <p><a href="../../index.html" class="back-link">← Return to Student Login</a></p>
+            </div>
+        </main>
+    </div>
+
+    <script src="../admin-common.js"></script>
+    <script src="./login.js"></script>
+</body>
+</html>
